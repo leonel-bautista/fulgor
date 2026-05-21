@@ -1,0 +1,5 @@
+section#createForm {
+  padding-block: 5ch;
+  place-items: center;
+  background-color: var(--bg-shade-color);
+}

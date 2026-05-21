@@ -1,0 +1,15 @@
+.cardsList {
+  height: min-content;
+  list-style: none;
+  display: grid;
+  gap: 2em;
+
+  .list__item {
+    display: contents;
+  }
+}
+
+.cardsList {
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  /* place-items: center; */
+}

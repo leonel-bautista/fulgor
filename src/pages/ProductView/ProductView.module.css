@@ -1,0 +1,4 @@
+section#productInfo {
+  padding-block: 5ch;
+  background-color: var(--bg-shade-color);
+}

@@ -1,0 +1,15 @@
+.starRating {
+  display: flex;
+  align-items: center;
+  gap: 1ch;
+
+  :is(.ratingMark, .ratingAmount) {
+    color: var(--text-muted-color);
+  }
+
+  .ratingStars {
+    font-size: calc(var(--p-size) * 1.1);
+    line-height: initial;
+    color: var(--secondary-color);
+  }
+}

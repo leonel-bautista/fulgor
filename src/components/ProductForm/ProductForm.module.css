@@ -1,0 +1,108 @@
+#productForm {
+  width: min(80ch, 100%);
+  min-height: 30ch;
+  padding: 2ch;
+
+  display: grid;
+  gap: 2ch;
+  grid-template-rows: auto 1fr auto;
+
+  background-color: var(--bg-color);
+  box-shadow: var(--lower-shadow);
+}
+
+#productForm fieldset {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(30ch, 100%), 1fr));
+  gap: 2ch;
+  border: none;
+}
+
+.inputContainer {
+  height: fit-content;
+  display: flex;
+  flex-wrap: wrap;
+
+  &:focus-within {
+    label { color: var(--text-color); }
+    input { background-color: var(--bg-color); }
+  }
+
+  label {
+    line-height: 2;
+    font-weight: var(--bold-weight);
+    text-transform: uppercase;
+    color: var(--text-contrast-muted-color);
+  }
+
+  input {
+    width: 100%;
+    height: 40px;
+    padding: .6em 1em;
+
+    border: none;
+    background-color: var(--bg-shade-color);
+    appearance: textfield;
+    -moz-appearance: textfield;
+
+    &::-webkit-inner-spin-button,
+    &::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+    }
+
+    &::placeholder {
+      color: var(--text-contrast-muted-color);
+    }
+  }
+
+  input[name="image"] {
+    cursor: pointer;
+
+    &::placeholder {
+      color: red;
+    }
+  }
+
+  input[name="price"] {
+    anchor-name: --input_price;
+    padding-left: 3ch;
+  }
+
+  .priceTag {
+    aspect-ratio: 1;
+    align-content: center;
+    text-align: center;
+
+    position: absolute;
+    position-anchor: --input_price;
+    left: anchor(left);
+    top: anchor(top);
+    bottom: anchor(bottom);
+
+    color: var(--text-contrast-muted-color);
+    pointer-events: none;
+  }
+}
+
+.actionsContainer {
+  margin-top: 2ch;
+  display: flex;
+  gap: 2ch;
+
+  button {
+    padding: .6em 1em;
+    border: none;
+    cursor: pointer;
+  }
+
+  button[type="submit"] {
+    font-weight: var(--bolder-weight);
+    text-transform: uppercase;
+    color: var(--text-contrast-color);
+    background-color: var(--primary-color);
+  }
+
+  button:disabled {
+    opacity: .5;
+  }
+}

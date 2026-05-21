@@ -1,0 +1,26 @@
+.layout__footer {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  box-shadow: var(--upper-shadow);
+  background-color: var(--bg-color);
+  z-index: 500;
+
+  small {
+    color: var(--text-muted-color);
+  }
+}
+
+.footer__teamSection {
+  padding-block: 2em;
+
+  h4 {
+    text-align: center;
+    color: var(--text-contrast-muted-color);
+  }
+}
+
+.footer__extraSection {
+  min-height: 100px;
+  display: grid;
+  place-items: center;
+}

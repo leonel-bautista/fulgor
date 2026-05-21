@@ -1,0 +1,88 @@
+.productCard {
+  width: 250px;
+  position: relative;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 2;
+  gap: 0;
+  overflow: hidden;
+  box-shadow: var(--lower-shadow);
+
+  &:hover,
+  &:focus-within {
+    box-shadow: var(--lower-shadow), var(--sides-shadow);
+  }
+}
+
+.productCard header {
+  height: min-content;
+  anchor-name: --card_header;
+  background-color: var(--bg-shade-color);
+
+  .image {
+    aspect-ratio: 1;
+    width: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background-color: var(--bg-shade-color);
+  }
+
+  .cardBookmarkButton {
+    height: calc(var(--p-size) * 1.3);
+    padding: .5ch;
+    position: absolute;
+    position-anchor: --card_header;
+    top: calc(anchor(top) + .5ch);
+    right: calc(anchor(right) + .5ch);
+    box-sizing: content-box;
+  }
+}
+
+.productCard footer {
+  padding: 1ch;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+
+  .title,
+  .price {
+    font-family: var(--p-family);
+  }
+
+  .title {
+    font-size: var(--p-size);
+    font-weight: var(--normal-weight);
+    font-family: var(--p-family);
+    line-height: var(--normal-lh);
+
+    overflow: clip;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .card__link {
+    text-decoration: none;
+    color: inherit;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--accent-color);
+    }
+
+    &::before {
+      content: "";
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+  }
+
+  .price {
+    margin-top: auto;
+  }
+}

@@ -1,0 +1,38 @@
+section#hero {
+  height: 70svh;
+  background-image:
+    linear-gradient(to top in oklab, var(--bg-shade-color), transparent),
+    linear-gradient(to bottom left in oklab, var(--primary-color), var(--accent-color));
+  color: var(--text-contrast-color);
+
+  h1 {
+    font-style: italic;
+    font-weight: var(--bolder-weight);
+    text-transform: uppercase;
+    line-height: var(--sm-lh);
+    align-self: end;
+
+    color: transparent;
+    -webkit-text-stroke: 2px var(--secondary-color);
+
+    span {
+      color: var(--secondary-color);
+    }
+  }
+
+  p {
+    font-size: var(--h5-size);
+    align-self: start;
+  }
+}
+
+section#featured {
+  padding-block: 4em;
+  display: grid;
+  gap: 2em;
+  grid-template-rows: auto 1fr;
+
+  h2 {
+    text-align: center;
+  }
+}

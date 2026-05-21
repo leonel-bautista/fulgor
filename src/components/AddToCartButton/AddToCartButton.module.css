@@ -1,0 +1,10 @@
+.addToCartButton {
+  padding-block: 1em;
+  text-transform: uppercase;
+  font-weight: var(--bolder-weight);
+
+  border: none;
+  color: var(--text-contrast-color);
+  background-color: var(--primary-color);
+  cursor: pointer;
+}

@@ -1,0 +1,59 @@
+.counterMenu {
+  list-style: none;
+  display: flex;
+  border: 2px solid var(--bg-shade-color);
+
+  &:focus-within {
+    border-color: transparent;
+    border-image: linear-gradient(
+      in oklab to top right,
+      var(--accent-color),
+      var(--primary-color) 70%
+    ) 2;
+  }
+
+  >li {
+    display: contents;
+  }
+
+  button,
+  input {
+    background: none;
+    border: none;
+  }
+
+  button {
+    aspect-ratio: 1;
+    height: 100%;
+
+    color: var(--text-muted-color);
+    background-color: var(--bg-color);
+    cursor: pointer;
+
+    &:hover {
+      color: var(--text-color);
+      background-color: var(--bg-shade-color);
+    }
+
+    &:focus-visible,
+    &:active {
+      color: var(--accent-color);
+    }
+  }
+
+  input {
+    width: 6ch;
+    height: 100%;
+    padding-inline: 1ch;
+    text-align: center;
+
+    outline: transparent;
+    appearance: textfield;
+    -moz-appearance: textfield;
+
+    &::-webkit-inner-spin-button,
+    &::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+    }
+  }
+}

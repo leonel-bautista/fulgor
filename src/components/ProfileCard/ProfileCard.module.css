@@ -1,0 +1,36 @@
+.profileCard {
+  padding: 1ch;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1ch;
+
+  box-shadow: var(--sides-shadow);
+  background-color: var(--bg-color);
+  overflow: hidden;
+
+  &:hover,
+  &:focus-within {
+    box-shadow: var(--lower-shadow), var(--sides-shadow);
+  }
+}
+
+.profileCard header {
+  place-content: center;
+
+  .photo {
+    aspect-ratio: 1;
+    width: 60px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
+.profileCard footer {
+  display: flex;
+  flex-direction: column;
+
+  .name {
+    line-height: var(--normal-lh);
+  }
+}

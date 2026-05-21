@@ -1,0 +1,18 @@
+.bookmarkButton {
+  aspect-ratio: 1;
+  border: none;
+  color: var(--bg-color);
+  background-color: transparent;
+  cursor: pointer;
+  z-index: 50;
+
+  &[data-bookmarked="true"] {
+    color: var(--accent-color);
+  }
+
+  svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+}

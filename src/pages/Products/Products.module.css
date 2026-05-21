@@ -1,0 +1,6 @@
+section#products {
+  padding-block: 5ch;
+  margin-block: 10ch;
+  display: grid;
+  background-color: var(--bg-shade-color);
+}

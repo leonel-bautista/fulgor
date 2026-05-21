@@ -1,0 +1,26 @@
+.cardsList {
+  height: min-content;
+  list-style: none;
+  display: grid;
+  gap: 2em;
+
+  .list__item {
+    display: contents;
+  }
+}
+
+.cardsList.carousel {
+  padding-bottom: 2em;
+  grid-auto-flow: column;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+
+  >.list__item>* {
+    scroll-snap-align: start;
+  }
+}
+
+.cardsList.list {
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  place-items: center;
+}
