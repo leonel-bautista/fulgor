@@ -1,30 +1,30 @@
 [
   {
-    "foto": "/src/assets/profiles/juanperez.png",
+    "foto": "/profiles/juanperez.png",
     "nombre": "Juan Pérez",
     "email": "juan.perez@fulgor.com",
     "cargo": "CEO"
   },
   {
-    "foto": "/src/assets/profiles/mariagomez.png",
+    "foto": "/profiles/mariagomez.png",
     "nombre": "María Gómez",
     "email": "maria.gomez@fulgor.com",
     "cargo": "Directora de Marketing"
   },
   {
-    "foto": "/src/assets/profiles/carlosrodriguez.png",
+    "foto": "/profiles/carlosrodriguez.png",
     "nombre": "Carlos Rodríguez",
     "email": "carlos.rodriguez@fulgor.com",
     "cargo": "Desarrollador Principal"
   },
   {
-    "foto": "/src/assets/profiles/lauramartinez.png",
+    "foto": "/profiles/lauramartinez.png",
     "nombre": "Laura Martínez",
     "email": "laura.martinez@fulgor.com",
     "cargo": "Diseñadora de UX"
   },
   {
-    "foto": "/src/assets/profiles/miguelsanchez.png",
+    "foto": "/profiles/miguelsanchez.png",
     "nombre": "Miguel Sánchez",
     "email": "miguel.sanchez@fulgor.com",
     "cargo": "Gerente de Ventas"

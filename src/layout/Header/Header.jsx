@@ -8,7 +8,7 @@ export const Header = () => {
       <nav>
         <div className={styles.logoContainer}>
           <Link to="/" className={`${styles.nav__link} ${styles.homeLink}`}>
-            <img src="/src/assets/vite.svg" alt="Logo de Fulgor" className={styles.header__logo} />
+            <img src="/vite.svg#vite" alt="Logo" className={styles.header__logo} />
             <span>Fulgor</span>
           </Link>
         </div>

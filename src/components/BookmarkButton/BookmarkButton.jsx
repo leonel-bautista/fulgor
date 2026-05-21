@@ -18,7 +18,7 @@ export const BookmarkButton = ({ className }) => {
       onClick={handleClick}
       data-bookmarked={isBookmarked}
     >
-        <svg><use href="/src/assets/heart.svg"></use></svg>
+        <svg><use href="/heart.svg#heart"></use></svg>
     </button>
   )
 }

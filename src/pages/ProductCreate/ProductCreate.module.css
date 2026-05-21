@@ -1,4 +1,5 @@
 section#createForm {
+  min-height: 85svh;
   padding-block: 5ch;
   place-items: center;
   background-color: var(--bg-shade-color);
